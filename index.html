@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alert App</title>
+  </head>
+  <body>
+    <div id="app">
+      <h1>Alert Management System</h1>
+      <div id="alert-form">
+        <h2>Create New Alert</h2>
+        <form id="new-alert-form">
+          <div>
+            <label for="title">Alert Title:</label>
+            <input type="text" id="title" name="title" required>
+          </div>
+          <div>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div>
+            <label for="severity">Severity:</label>
+            <select id="severity" name="severity" required>
+              <option value="low">Low</option>
+              <option value="medium">Medium</option>
+              <option value="high">High</option>
+              <option value="critical">Critical</option>
+            </select>
+          </div>
+          <button type="submit">Create Alert</button>
+        </form>
+      </div>
+      
+      <div id="alerts-section">
+        <h2>All Alerts</h2>
+        <div id="alerts-list"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
